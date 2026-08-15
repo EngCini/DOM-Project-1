@@ -24,8 +24,8 @@ plusButtons.forEach(function(button) {
          updateTotal();
 
 
-    })
-})
+    });
+});
 
 
 
@@ -54,9 +54,9 @@ minusButtons.forEach(function(button) {
             //  call for the function to update the total
              updateTotal();
 
-        }
-    })
-})
+        };
+    });
+});
 
 // find all three delete buttons and store them
 const deleteButtons = document.querySelectorAll('.fa-trash-alt');
@@ -75,7 +75,7 @@ deleteButtons.forEach(function(button){
 
          //  call for the function to update the total
          updateTotal();
-    })
+    });
 });
 
 
@@ -122,7 +122,7 @@ function updateTotal(){
 
     const totalCost = document.querySelector('.total');
     totalCost.textContent = total + '$';
-}
+};
 
 // this means The page just started, so calculate the initial total now
 updateTotal();
